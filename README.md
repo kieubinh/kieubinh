@@ -32,5 +32,5 @@ Some of the solutions I have built include:
 
 ### Contact
 
-- Email: binhkt.uts@gmail.com
+- Email: binhkt.vnu@gmail.com
 - LinkedIn: [Thanh Binh Kieu](https://www.linkedin.com/in/thanh-binh-kieu-9865923b/)

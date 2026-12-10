@@ -33,4 +33,4 @@ Some of the solutions I have built include:
 ### Contact
 
 - Email: binh@kieu.app
-- LinkedIn: [Thanh Binh Kieu](https://www.linkedin.com/in/thanh-binh-kieu-9865923b/)
+- LinkedIn: [Thanh Binh Kieu](https://www.linkedin.com/in/kieubinh)
